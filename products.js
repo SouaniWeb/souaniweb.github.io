@@ -1,4 +1,4 @@
-const PRODUCTS=[
+const PRODUCTS = [
   {
     "id": 1,
     "categorie": "tv",
@@ -8,7 +8,8 @@ const PRODUCTS=[
     "badge": "Populaire",
     "prixIndicatif": "",
     "imageUrl": "",
-    "lienAmazon": "https://www.amazon.fr/s?k=Fire%20TV%20Stick&tag=souanishop-21"
+    "lienAmazon": "https://www.amazon.fr/s?k=Fire%20TV%20Stick&tag=souanishop-21",
+    "lienBol": "https://partner.bol.com/click/click?p=1&t=url&s=1578148&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fbe%2Ffr%2Fs%2F%3Fsearchtext%3DFire%2BTV%2BStick&name=Fire%20TV%20Stick"
   },
   {
     "id": 2,
@@ -19,7 +20,8 @@ const PRODUCTS=[
     "badge": "Indispensable",
     "prixIndicatif": "",
     "imageUrl": "",
-    "lienAmazon": "https://www.amazon.fr/s?k=T%C3%A9l%C3%A9commande%20universelle&tag=souanishop-21"
+    "lienAmazon": "https://www.amazon.fr/s?k=T%C3%A9l%C3%A9commande%20universelle&tag=souanishop-21",
+    "lienBol": "https://partner.bol.com/click/click?p=1&t=url&s=1578148&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fbe%2Ffr%2Fs%2F%3Fsearchtext%3DT%25C3%25A9l%25C3%25A9commande%2Buniverselle&name=T%C3%A9l%C3%A9commande%20universelle"
   },
   {
     "id": 3,
@@ -30,7 +32,8 @@ const PRODUCTS=[
     "badge": "",
     "prixIndicatif": "",
     "imageUrl": "",
-    "lienAmazon": "https://www.amazon.fr/s?k=C%C3%A2ble%20HDMI%204K&tag=souanishop-21"
+    "lienAmazon": "https://www.amazon.fr/s?k=C%C3%A2ble%20HDMI%204K&tag=souanishop-21",
+    "lienBol": "https://partner.bol.com/click/click?p=1&t=url&s=1578148&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fbe%2Ffr%2Fs%2F%3Fsearchtext%3DC%25C3%25A2ble%2BHDMI%2B4K&name=C%C3%A2ble%20HDMI%204K"
   },
   {
     "id": 4,
@@ -41,7 +44,8 @@ const PRODUCTS=[
     "badge": "",
     "prixIndicatif": "",
     "imageUrl": "",
-    "lienAmazon": "https://www.amazon.fr/s?k=Support%20mural%20TV&tag=souanishop-21"
+    "lienAmazon": "https://www.amazon.fr/s?k=Support%20mural%20TV&tag=souanishop-21",
+    "lienBol": "https://partner.bol.com/click/click?p=1&t=url&s=1578148&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fbe%2Ffr%2Fs%2F%3Fsearchtext%3DSupport%2Bmural%2BTV&name=Support%20mural%20TV"
   },
   {
     "id": 5,
@@ -52,7 +56,8 @@ const PRODUCTS=[
     "badge": "Bon plan",
     "prixIndicatif": "",
     "imageUrl": "",
-    "lienAmazon": "https://www.amazon.fr/s?k=Barre%20de%20son&tag=souanishop-21"
+    "lienAmazon": "https://www.amazon.fr/s?k=Barre%20de%20son&tag=souanishop-21",
+    "lienBol": "https://partner.bol.com/click/click?p=1&t=url&s=1578148&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fbe%2Ffr%2Fs%2F%3Fsearchtext%3DBarre%2Bde%2Bson&name=Barre%20de%20son"
   },
   {
     "id": 6,
@@ -63,7 +68,8 @@ const PRODUCTS=[
     "badge": "",
     "prixIndicatif": "",
     "imageUrl": "",
-    "lienAmazon": "https://www.amazon.fr/s?k=R%C3%A9p%C3%A9teur%20Wi-Fi&tag=souanishop-21"
+    "lienAmazon": "https://www.amazon.fr/s?k=R%C3%A9p%C3%A9teur%20Wi-Fi&tag=souanishop-21",
+    "lienBol": "https://partner.bol.com/click/click?p=1&t=url&s=1578148&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fbe%2Ffr%2Fs%2F%3Fsearchtext%3DR%25C3%25A9p%25C3%25A9teur%2BWi-Fi&name=R%C3%A9p%C3%A9teur%20Wi-Fi"
   },
   {
     "id": 7,
@@ -74,7 +80,8 @@ const PRODUCTS=[
     "badge": "Populaire",
     "prixIndicatif": "",
     "imageUrl": "",
-    "lienAmazon": "https://www.amazon.fr/s?k=Airfryer&tag=souanishop-21"
+    "lienAmazon": "https://www.amazon.fr/s?k=Airfryer&tag=souanishop-21",
+    "lienBol": "https://partner.bol.com/click/click?p=1&t=url&s=1578148&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fbe%2Ffr%2Fs%2F%3Fsearchtext%3DAirfryer&name=Airfryer"
   },
   {
     "id": 8,
@@ -85,7 +92,8 @@ const PRODUCTS=[
     "badge": "",
     "prixIndicatif": "",
     "imageUrl": "",
-    "lienAmazon": "https://www.amazon.fr/s?k=Coupe-l%C3%A9gumes&tag=souanishop-21"
+    "lienAmazon": "https://www.amazon.fr/s?k=Coupe-l%C3%A9gumes&tag=souanishop-21",
+    "lienBol": "https://partner.bol.com/click/click?p=1&t=url&s=1578148&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fbe%2Ffr%2Fs%2F%3Fsearchtext%3DCoupe-l%25C3%25A9gumes&name=Coupe-l%C3%A9gumes"
   },
   {
     "id": 9,
@@ -96,7 +104,8 @@ const PRODUCTS=[
     "badge": "",
     "prixIndicatif": "",
     "imageUrl": "",
-    "lienAmazon": "https://www.amazon.fr/s?k=Bo%C3%AEtes%20herm%C3%A9tiques&tag=souanishop-21"
+    "lienAmazon": "https://www.amazon.fr/s?k=Bo%C3%AEtes%20herm%C3%A9tiques&tag=souanishop-21",
+    "lienBol": "https://partner.bol.com/click/click?p=1&t=url&s=1578148&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fbe%2Ffr%2Fs%2F%3Fsearchtext%3DBo%25C3%25AEtes%2Bherm%25C3%25A9tiques&name=Bo%C3%AEtes%20herm%C3%A9tiques"
   },
   {
     "id": 10,
@@ -107,7 +116,8 @@ const PRODUCTS=[
     "badge": "",
     "prixIndicatif": "",
     "imageUrl": "",
-    "lienAmazon": "https://www.amazon.fr/s?k=Machine%20%C3%A0%20caf%C3%A9&tag=souanishop-21"
+    "lienAmazon": "https://www.amazon.fr/s?k=Machine%20%C3%A0%20caf%C3%A9&tag=souanishop-21",
+    "lienBol": "https://partner.bol.com/click/click?p=1&t=url&s=1578148&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fbe%2Ffr%2Fs%2F%3Fsearchtext%3DMachine%2B%25C3%25A0%2Bcaf%25C3%25A9&name=Machine%20%C3%A0%20caf%C3%A9"
   },
   {
     "id": 11,
@@ -118,7 +128,8 @@ const PRODUCTS=[
     "badge": "Bon plan",
     "prixIndicatif": "",
     "imageUrl": "",
-    "lienAmazon": "https://www.amazon.fr/s?k=Aspirateur%20robot&tag=souanishop-21"
+    "lienAmazon": "https://www.amazon.fr/s?k=Aspirateur%20robot&tag=souanishop-21",
+    "lienBol": "https://partner.bol.com/click/click?p=1&t=url&s=1578148&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fbe%2Ffr%2Fs%2F%3Fsearchtext%3DAspirateur%2Brobot&name=Aspirateur%20robot"
   },
   {
     "id": 12,
@@ -129,6 +140,7 @@ const PRODUCTS=[
     "badge": "",
     "prixIndicatif": "",
     "imageUrl": "",
-    "lienAmazon": "https://www.amazon.fr/s?k=Po%C3%AAle%20antiadh%C3%A9sive&tag=souanishop-21"
+    "lienAmazon": "https://www.amazon.fr/s?k=Po%C3%AAle%20antiadh%C3%A9sive&tag=souanishop-21",
+    "lienBol": "https://partner.bol.com/click/click?p=1&t=url&s=1578148&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fbe%2Ffr%2Fs%2F%3Fsearchtext%3DPo%25C3%25AAle%2Bantiadh%25C3%25A9sive&name=Po%C3%AAle%20antiadh%C3%A9sive"
   }
 ];

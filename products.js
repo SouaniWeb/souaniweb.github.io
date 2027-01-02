@@ -286,5 +286,19 @@ const PRODUCTS = [
     "imageUrl": "",
     "lienAmazon": "https://www.amazon.fr/s?k=Parfum%20homme&tag=souanishop-21",
     "lienBol": "https://partner.bol.com/click/click?p=1&t=url&s=1578148&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fbe%2Ffr%2Fs%2F%3Fsearchtext%3DParfum%2Bhomme&name=Parfum%20homme"
+  },
+  {
+    "id": 25,
+    "categorie": "voyage",
+    "iconeSvg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"28\" cy=\"30\" r=\"19\" fill=\"#e0f2fe\"/><path d=\"M9 30h38M28 11c6 6 6 32 0 38M28 11c-6 6-6 32 0 38M13 19h30M13 41h30\"/><rect x=\"39\" y=\"38\" width=\"17\" height=\"19\" rx=\"3\" fill=\"#fff7ed\" stroke=\"#ea580c\"/><path d=\"M45 38v6h11M45 50h6\" stroke=\"#ea580c\"/></svg>",
+    "titre": "eSIM voyage Simbye",
+    "description": "Internet en voyage dans 190+ pays. eSIM reçue par e-mail ou dans l’application. Prix sur le site Simbye.",
+    "badge": "Nouveau",
+    "prixIndicatif": "",
+    "imageUrl": "",
+    "lienAmazon": "",
+    "lienBol": "",
+    "lienAwin": "https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3208647&clickref=souani-boutique&ued=https%3A%2F%2Fsimbye.com%2F",
+    "libelleAwin": "Voir sur Simbye"
   }
 ];
